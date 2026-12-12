@@ -30,3 +30,6 @@ Answers use FY2025; "over the last year" compares FY2025 with FY2024.
 
 ## Possible improvements
 Natural language matching, year selection, company comparisons and a web interface (Flask).
+
+## About this project
+Built as a learning project during the BCG X GenAI Job Simulation on Forage, with AI assistance.
