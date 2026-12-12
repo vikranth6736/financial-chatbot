@@ -1,0 +1,43 @@
+[PASS] Microsoft | What is the total revenue?
+       Microsoft's total revenue in FY2025 was $281.7 billion.
+[PASS] Microsoft | How has net income changed over the last year?
+       Microsoft's net income increased by $13.7 billion (+15.5%), from $88.1 billion in FY2024 to $101.8 billion in FY2025.
+[PASS] Microsoft | What is the net profit margin?
+       Microsoft's net profit margin in FY2025 was 36.1%.
+[PASS] Microsoft | What are the total assets and liabilities?
+       At the end of FY2025, Microsoft had total assets of $619.0 billion and total liabilities of $275.5 billion.
+[PASS] Microsoft | How has operating cash flow changed over the last year?
+       Microsoft's operating cash flow increased by $17.6 billion (+14.9%), from $118.5 billion in FY2024 to $136.2 billion in FY2025.
+[PASS] Tesla | What is the total revenue?
+       Tesla's total revenue in FY2025 was $94.8 billion.
+[PASS] Tesla | How has net income changed over the last year?
+       Tesla's net income decreased by $3.3 billion (-46.5%), from $7.1 billion in FY2024 to $3.8 billion in FY2025.
+[PASS] Tesla | What is the net profit margin?
+       Tesla's net profit margin in FY2025 was 4.0%.
+[PASS] Tesla | What are the total assets and liabilities?
+       At the end of FY2025, Tesla had total assets of $137.8 billion and total liabilities of $54.9 billion.
+[PASS] Tesla | How has operating cash flow changed over the last year?
+       Tesla's operating cash flow decreased by $0.2 billion (-1.2%), from $14.9 billion in FY2024 to $14.7 billion in FY2025.
+[PASS] Apple | What is the total revenue?
+       Apple's total revenue in FY2025 was $416.2 billion.
+[PASS] Apple | How has net income changed over the last year?
+       Apple's net income increased by $18.3 billion (+19.5%), from $93.7 billion in FY2024 to $112.0 billion in FY2025.
+[PASS] Apple | What is the net profit margin?
+       Apple's net profit margin in FY2025 was 26.9%.
+[PASS] Apple | What are the total assets and liabilities?
+       At the end of FY2025, Apple had total assets of $359.2 billion and total liabilities of $285.5 billion.
+[PASS] Apple | How has operating cash flow changed over the last year?
+       Apple's operating cash flow decreased by $6.8 billion (-5.7%), from $118.3 billion in FY2024 to $111.5 billion in FY2025.
+[PASS] apple | 1
+       Apple's total revenue in FY2025 was $416.2 billion.
+[PASS] TESLA |   WHAT IS THE TOTAL REVENUE  
+       Tesla's total revenue in FY2025 was $94.8 billion.
+[PASS] Apple | Should I buy this stock?
+       Sorry, I can only provide information on predefined queries.
+[PASS] Google | What is the total revenue?
+       Sorry, I only have data for Microsoft, Tesla and Apple.
+[PASS] Microsoft | 
+       Sorry, I can only provide information on predefined queries.
+
+20/20 tests passed
+Value spot checks passed

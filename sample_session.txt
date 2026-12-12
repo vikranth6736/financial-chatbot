@@ -1,0 +1,10 @@
+Financial Chatbot (FY2023-FY2025). Type 'quit' to exit.
+
+Company (Microsoft, Tesla, Apple):   1. What is the total revenue?
+  2. How has net income changed over the last year?
+  3. What is the net profit margin?
+  4. What are the total assets and liabilities?
+  5. How has operating cash flow changed over the last year?
+Your question (number or text): Bot: Tesla's net income decreased by $3.3 billion (-46.5%), from $7.1 billion in FY2024 to $3.8 billion in FY2025.
+
+Company (Microsoft, Tesla, Apple): Goodbye!
